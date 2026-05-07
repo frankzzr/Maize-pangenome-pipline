@@ -31,7 +31,7 @@ RepeatMasker(v4.1.1) -a -nolow -no_is -norna -parallel 1 -lib custom_repeats.fa 
 1) homologous prediction
 miniprot -t8 --gff miniprot/annot.gff evidence.fasta genome.fa > miniprot/alignments.out
 2) denovo forecasts
-augustus(v3.2.3) --species=human genome.fa > augustus/predictions.gff
+augustus(v3.2.3) --species=spe genome.fa > augustus/predictions.gff
 glimmerhmm(v3.0.4) genome.fa -d /path/to/trained_model -g glimmerhmm/predictions.gff
 athom(v2013.11.29) snap/predictions.zff -gene-stats > snap/predictions.gff
 genscan(v1.0) /path/to/genscan/mat_file genome.fa 1 > genscan/predictions.txt
