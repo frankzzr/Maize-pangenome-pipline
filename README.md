@@ -1,1 +1,1 @@
-Maize-pangenome-pipline
+Maize-pangenome-pipeline
